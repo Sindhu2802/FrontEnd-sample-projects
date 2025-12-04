@@ -1,0 +1,72 @@
+body{
+    background-color:rgb(171, 110, 5);
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    margin: 100px;
+      background: url(ss2.png) no-repeat center center;
+    background-size: cover;  
+    transition: transform 0.1s ease, background-color 0.2s;
+    box-sizing: border-box;
+    
+    
+
+}
+.calculator{
+    width: 300px;
+    height: 500px;
+    border-radius: 10px;
+    background-color: #6980a0;
+    padding: 30px;
+      animation: bounceIn 0.5s ease;
+    box-shadow: 0 0 5px #00ffff,
+        0 0 25px cyan, 0 0 50px cyan,
+        0 0 100px cyan, 0 0 200px cyan;
+          
+}
+@keyframes bounceIn {
+    0% { transform: scale(0.5); opacity: 0; }
+    60% { transform: scale(1.2); opacity: 1; }
+    100% { transform: scale(1); }
+}
+     
+   
+
+.display{
+  height: 60px;
+  font-size: 24px;
+  text-align: right;
+  padding: 5px;
+  background-color: #6980a0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  overflow:auto ;
+
+}
+.button{
+    display: grid;
+    grid-template-columns: repeat( 4,3fr); 
+    gap:5px;
+}
+   
+button{
+      
+    height: 80px;
+    width: 70px;
+    font-size: 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 30px;
+    background-color: rgb(126, 126, 211);
+    cursor: pointer;
+   transition: transform 0.1s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+button:hover{
+    background-color: red;
+}
+button:active {
+    transform: scale(0.95);       /* press animation */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
